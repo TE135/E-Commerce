@@ -1,0 +1,56 @@
+[
+  {
+    "id": "COL001",
+    "name": "Women's Collection",
+    "description": "Discover effortless elegance and modern trends curated for every woman's wardrobe. From timeless dresses and everyday essentials to statement accessories, find pieces designed to make you feel confident. Refresh your style with comfortable fabrics and silhouettes crafted for all occasions.",
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL002",
+    "name": "Men's Collection",
+    "description": "Elevate your daily look with sharp tailoring, versatile casuals, and rugged essentials built for modern men. Whether you are dressing for work, weekend outings, or special evenings, this collection balances comfort with refined style. Explore durable, trend-setting pieces made to last.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL003",
+    "name": "Children's Collection",
+    "description": "Keep little ones comfortable, playful, and stylish with our thoughtfully crafted kids' apparel. Featuring soft, breathable fabrics and vibrant designs, these outfits are built to keep up with every adventure. Discover durable everyday favorites for toddlers and growing children alike.",
+    "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL004",
+    "name": "Summer Essentials",
+    "description": "Beat the heat in breezy, lightweight styles designed for sunny days and tropical getaways. Explore airy dresses, crisp t-shirts, UV-protective eyewear, and vacation-ready footwear in vibrant seasonal hues. Stay cool and effortlessly chic from beachside mornings to warm summer evenings.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL005",
+    "name": "Winter Collection",
+    "description": "Embrace the chill with cozy knitwear, insulated outerwear, and rich layered textures built for colder days. Our winter edit blends maximum warmth with sleek, contemporary tailoring so you never compromise style for comfort. Stock up on cold-weather staples made to brave the season.",
+    "image": "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL006",
+    "name": "Luxury & Premium",
+    "description": "Indulge in exquisite craftsmanship, fine materials, and iconic designer pieces from world-renowned brands. Each item in this curated edit delivers unmatched quality, timeless sophistication, and standout prestige. Perfect for special occasions or elevating your everyday signature look.",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL008",
+    "name": "Casual & Streetwear",
+    "description": "Make an effortless statement with relaxed fits, bold graphics, and urban-inspired everyday essentials. Combining laid-back comfort with contemporary street culture, this collection brings fresh energy to your daily rotation. Mix and match classic sneakers, oversized tees, and iconic accessories.",
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL009",
+    "name": "New Arrivals",
+    "description": "Be the first to shop our latest seasonal drops, fresh silhouettes, and just-landed brand favorites. Updated regularly with the newest trends in fashion, footwear, eyewear, and beauty, there is always something exciting to discover. Stay ahead of the style curve and refresh your wardrobe today.",
+    "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  },
+  {
+    "id": "COL010",
+    "name": "Exclusive Deals",
+    "description": "Unlock unbeatable savings on top-rated products, seasonal must-haves, and customer favorites for a limited time. Enjoy steep markdowns across apparel, watches, sunglasses, cosmetics, and footwear without compromising on quality. Grab these exclusive offers now while stocks last.",
+    "image": "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=800&h=533&fit=crop&crop=faces,center&q=80"
+  }
+]

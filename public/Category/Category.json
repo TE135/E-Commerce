@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Dresses",
+    "items_count": "548 Items",
+    "discount": "25% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/3534/3534312.png"
+  },
+  {
+    "id": 2,
+    "name": "Watches",
+    "items_count": "65 Items",
+    "discount": "15% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/2972/2972531.png"
+  },
+  {
+    "id": 3,
+    "name": "Glasses",
+    "items_count": "48 Items",
+    "discount": "10% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/1023/1023656.png"
+  },
+  {
+    "id": 4,
+    "name": "Cosmetics",
+    "items_count": "59 Items",
+    "discount": "30% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/3163/3163203.png"
+  },
+  {
+    "id": 5,
+    "name": "Shoes",
+    "items_count": "210 Items",
+    "discount": "20% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/2589/2589903.png"
+  },
+  {
+    "id": 6,
+    "name": "T-Shirt",
+    "items_count": "320 Items",
+    "discount": "40% OFF",
+    "image": "https://cdn-icons-png.flaticon.com/512/892/892458.png"
+  }
+]
