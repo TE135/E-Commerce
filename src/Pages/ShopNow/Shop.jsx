@@ -27,12 +27,12 @@ const Shop = () => {
 
                     <div className="border px-36 md:px-2 flex gap-2 md:gap-6 md:block border-gray-400 p-2 rounded-md ">
                         <div className="mx-auto ">
-                            <h3 className="border-b border-gray-400  text-xl pb-2 mb-2">Category</h3>
+                            <h3 className="border-b border-gray-400  text-xl pb-2 mb-2 text-black">Category</h3>
                             {
                                 Category.map((Pro) => (
-                                    <div className="flex gap-2 items-center mb-2 ">
-                                        <input type="checkbox" checked={category === Pro.name} />
-                                        <p className="cursor-pointer" onClick={() => HandleCategory(Pro.name)}>{Pro.name}</p>
+                                    <div className="flex gap-2 items-center mb-2">
+                                        <input type="checkbox" checked={category === Pro.name} style={{ colorScheme: "light" }} />
+                                        <p className="cursor-pointer text-black" onClick={() => HandleCategory(Pro.name)}>{Pro.name}</p>
                                     </div>
                                 ))
                             }
@@ -40,12 +40,12 @@ const Shop = () => {
                         </div>
 
                         <div className=" mx-auto">
-                            <h3 className="border-b w-full border-gray-400   text-xl py-0 md:py-2 mt-0 md:mt-4 mb-2 pb-2">Size</h3>
+                            <h3 className="border-b w-full border-gray-400   text-xl py-0 md:py-2 mt-0 md:mt-4 mb-2 pb-2 text-black">Size</h3>
                             {
                                 [...new Set(Product.flatMap((p) => p.sizes))].map((p) => (
                                     <div className="flex gap-2 items-center mb-2 ">
-                                        <input type="checkbox" checked={size === p} />
-                                        <p className="cursor-pointer" onClick={() => HandleSize(p)}>{p}</p>
+                                        <input type="checkbox" checked={size === p} style={{ colorScheme: "light" }} />
+                                        <p className="cursor-pointer text-black" onClick={() => HandleSize(p)}>{p}</p>
                                     </div>
                                 ))
                             }
@@ -64,7 +64,7 @@ const Shop = () => {
                                     )
                                 }
                             </div>
-                        ) : <div className="text-center text-2xl">Opps ! Data is not found</div>
+                        ) : <div className="text-center text-2xl text-black">Opps ! Data is not found</div>
                     }
 
                 </div>

@@ -10,6 +10,8 @@ import Shop from './Pages/ShopNow/Shop.jsx';
 import About from './Pages/About/About.jsx';
 import Blog from './Pages/Blog/Blog.jsx';
 import SingleProductPage from './Components/SharedComponents/SingleProductPage.jsx';
+import Login from './Pages/Login/Login.jsx';
+import Register from './Pages/Register/Register.jsx';
 const router = createBrowserRouter([
   {
     path : "/",
@@ -31,6 +33,10 @@ const router = createBrowserRouter([
         path : "/shop/:id", Component : SingleProductPage
       },{
         path: "/contact" , Component : Contact  
+      },{
+        path: "/login" , Component : Login
+      },{
+        path: "/register" , Component : Register
       }
     ]
   }

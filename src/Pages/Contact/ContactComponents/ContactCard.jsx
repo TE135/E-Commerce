@@ -3,7 +3,7 @@
 const ContactCard = ({Title,ContactAddress,Logo}) => {
     return (
         <div>
-            <div className="rounded-xl bg-base-100 w-96 shadow-sm mx-auto">
+            <div className="rounded-xl bg-white text-black w-96 shadow-sm mx-auto">
                 <div className="flex justify-center mt-2 py-4">
                     <p className="text-4xl">{Logo}</p>
                 </div>

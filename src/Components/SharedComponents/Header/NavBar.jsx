@@ -20,7 +20,7 @@ const NavBar = () => {
                     <NavLink  to="/shop">All Category</NavLink>
                 </div>
 
-                <div className="hidden md:flex items-center md:gap-6 lg:gap-10 md:text-lg lg:text-xl">
+                <div className="hidden md:flex items-center md:gap-6 lg:gap-10 md:text-lg lg:text-xl text-gray-400">
                     <NavLink className={linkStyle} to="/">Home</NavLink>
                     <NavLink className={linkStyle} to="/Shop">Shop Now</NavLink>
                     <NavLink className={linkStyle} to="/About">About</NavLink>

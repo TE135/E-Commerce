@@ -29,7 +29,7 @@ const Support = () => {
     ];
 
     return (
-        <div  className="grid grid-cols-2 gap-4 container mx-auto px-10 justify-between md:grid-cols-4 md:px-20 lg:px-24">
+        <div  className="grid grid-cols-2 gap-4 container mx-auto px-10 justify-between md:grid-cols-4 md:px-20 lg:px-24 ">
             {
                 features.map((S) => (
                     <div className="flex items-center flex-col justify-center gap-3 border border-gray-200 w-60 text-center px-4 py-4 rounded-md">

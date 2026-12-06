@@ -6,7 +6,7 @@ const Card = ({ product }) => {
         <div>
             <div>
                 <Link to={`/Shop/${product.id}`}>
-                    <div className="card bg-base-100 w-96 shadow-sm p-2">
+                    <div className="card bg-white w-96 shadow-sm p-2">
                         <figure>
                             <img
                                 className="w-full h-96  object-cover object-center object-top rounded-t-lg"
@@ -14,8 +14,8 @@ const Card = ({ product }) => {
                                 alt="Shoes" />
                         </figure>
                         <div className="card-body">
-                            <h2 className="card-title">{product.title.slice(1, 30)}</h2>
-                            <p>{product.description.slice(1, 70)} ...</p>
+                            <h2 className="card-title text-black">{product.title.slice(1, 30)}</h2>
+                            <p className="text-black">{product.description.slice(1, 70)} ...</p>
                             <p className="flex justify-start items-center text-orange-500 gap-1 text-xl">
                                 <FaStar />
                                 <FaStar />
